@@ -1,0 +1,41 @@
+<!-- fragment_option_dialog.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tv_prompt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pilih pelatih favoritmu:"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <RadioGroup
+        android:id="@+id/rg_options"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp">
+
+        <RadioButton android:id="@+id/rb_saf" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sir Alex Ferguson" />
+        <RadioButton android:id="@+id/rb_mou" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Jose Mourinho" />
+        <RadioButton android:id="@+id/rb_lvg" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Louis van Gaal" />
+        <RadioButton android:id="@+id/rb_moyes" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="David Moyes" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btn_choose"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Pilih" />
+
+    <Button
+        android:id="@+id/btn_close"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tutup"
+        style="@style/Widget.MaterialComponents.Button.TextButton" />
+</LinearLayout>
